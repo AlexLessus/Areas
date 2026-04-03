@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculadora de Áreas</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Calculadora de Áreas</h1>
+      <p class="subtitle">Selecciona una figura, completa los datos y calcula su área.</p>
+
+      <section class="selector">
+        <button class="shape-btn" data-shape="circulo">Círculo</button>
+        <button class="shape-btn" data-shape="cuadrado">Cuadrado</button>
+        <button class="shape-btn" data-shape="triangulo">Triángulo</button>
+        <button class="shape-btn" data-shape="rombo">Rombo</button>
+      </section>
+
+      <section class="card">
+        <h2 id="shapeTitle">Figura: Círculo</h2>
+        <form id="areaForm">
+          <div id="inputsContainer"></div>
+          <button type="submit" class="calculate-btn">Calcular área</button>
+        </form>
+        <p id="result" class="result">Resultado: --</p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
